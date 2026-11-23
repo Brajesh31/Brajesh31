@@ -1,13 +1,40 @@
 {
-  "generatedAt": "2026-11-22T13:22:05.665Z",
+  "generatedAt": "2026-11-23T15:59:29.211Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "Brajesh31",
-    "publicRepos": 654,
-    "followers": 53,
-    "following": 200
+    "publicRepos": 655,
+    "followers": 95,
+    "following": 555
   },
   "repositories": [
+    {
+      "name": "vfx-ui-anime",
+      "url": "https://github.com/Brajesh31/vfx-ui-anime",
+      "description": "82 dependency-free, anime-inspired animated Web Components for modern interfaces. Framework-free UI controls with interactive demos and spring-driven motion.",
+      "stars": 2,
+      "forks": 1,
+      "language": "JavaScript",
+      "updatedAt": "2026-11-23T11:35:37Z"
+    },
+    {
+      "name": "PRISMORA-UI",
+      "url": "https://github.com/Brajesh31/PRISMORA-UI",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-11-23T06:39:02Z"
+    },
+    {
+      "name": "Brajesh31",
+      "url": "https://github.com/Brajesh31/Brajesh31",
+      "description": "Config files for my GitHub profile.",
+      "stars": 12,
+      "forks": 4,
+      "language": "TypeScript",
+      "updatedAt": "2026-11-23T02:01:56Z"
+    },
     {
       "name": "mechmotion-ui",
       "url": "https://github.com/Brajesh31/mechmotion-ui",
@@ -34,15 +61,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-11-20T11:15:58Z"
-    },
-    {
-      "name": "vfx-ui-anime",
-      "url": "https://github.com/Brajesh31/vfx-ui-anime",
-      "description": "82 dependency-free, anime-inspired animated Web Components for modern interfaces. Framework-free UI controls with interactive demos and spring-driven motion.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-20T06:02:22Z"
     },
     {
       "name": "Contact-Searching-Application",
@@ -1611,21 +1629,21 @@
       "updatedAt": "2026-11-12T14:26:16Z"
     },
     {
-      "name": "css-project-one",
-      "url": "https://github.com/Brajesh31/css-project-one",
-      "description": null,
-      "stars": 10,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-11-12T14:26:02Z"
-    },
-    {
       "name": "basil_assignment",
       "url": "https://github.com/Brajesh31/basil_assignment",
       "description": null,
       "stars": 10,
       "forks": 0,
       "language": "JavaScript",
+      "updatedAt": "2026-11-12T14:26:02Z"
+    },
+    {
+      "name": "css-project-one",
+      "url": "https://github.com/Brajesh31/css-project-one",
+      "description": null,
+      "stars": 10,
+      "forks": 0,
+      "language": "HTML",
       "updatedAt": "2026-11-12T14:26:02Z"
     },
     {
@@ -1692,21 +1710,21 @@
       "updatedAt": "2026-11-12T14:25:17Z"
     },
     {
-      "name": "Git_GitHub",
-      "url": "https://github.com/Brajesh31/Git_GitHub",
-      "description": null,
-      "stars": 10,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-11-12T14:25:12Z"
-    },
-    {
       "name": "mini-operation-system-scheduler",
       "url": "https://github.com/Brajesh31/mini-operation-system-scheduler",
       "description": null,
       "stars": 10,
       "forks": 0,
       "language": "C",
+      "updatedAt": "2026-11-12T14:25:12Z"
+    },
+    {
+      "name": "Git_GitHub",
+      "url": "https://github.com/Brajesh31/Git_GitHub",
+      "description": null,
+      "stars": 10,
+      "forks": 0,
+      "language": "HTML",
       "updatedAt": "2026-11-12T14:25:12Z"
     },
     {
@@ -2016,15 +2034,6 @@
       "updatedAt": "2026-11-12T14:20:03Z"
     },
     {
-      "name": "Brajesh31",
-      "url": "https://github.com/Brajesh31/Brajesh31",
-      "description": "Config files for my GitHub profile.",
-      "stars": 11,
-      "forks": 4,
-      "language": "TypeScript",
-      "updatedAt": "2026-11-12T14:16:16Z"
-    },
-    {
       "name": "Url-shortening-",
       "url": "https://github.com/Brajesh31/Url-shortening-",
       "description": null,
@@ -2160,21 +2169,21 @@
       "updatedAt": "2026-11-12T13:02:42Z"
     },
     {
-      "name": "Image_detecting_telegram_bot",
-      "url": "https://github.com/Brajesh31/Image_detecting_telegram_bot",
-      "description": null,
-      "stars": 10,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-11-12T13:02:41Z"
-    },
-    {
       "name": "quick-image-tool",
       "url": "https://github.com/Brajesh31/quick-image-tool",
       "description": null,
       "stars": 10,
       "forks": 0,
       "language": "CSS",
+      "updatedAt": "2026-11-12T13:02:41Z"
+    },
+    {
+      "name": "Image_detecting_telegram_bot",
+      "url": "https://github.com/Brajesh31/Image_detecting_telegram_bot",
+      "description": null,
+      "stars": 10,
+      "forks": 0,
+      "language": "Python",
       "updatedAt": "2026-11-12T13:02:41Z"
     },
     {
@@ -2232,21 +2241,21 @@
       "updatedAt": "2026-11-12T13:02:26Z"
     },
     {
-      "name": "React-Components-Library",
-      "url": "https://github.com/Brajesh31/React-Components-Library",
-      "description": null,
-      "stars": 10,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-12T13:02:19Z"
-    },
-    {
       "name": "Condition-and-Loops-in-JS-Assignment",
       "url": "https://github.com/Brajesh31/Condition-and-Loops-in-JS-Assignment",
       "description": null,
       "stars": 10,
       "forks": 0,
       "language": "HTML",
+      "updatedAt": "2026-11-12T13:02:19Z"
+    },
+    {
+      "name": "React-Components-Library",
+      "url": "https://github.com/Brajesh31/React-Components-Library",
+      "description": null,
+      "stars": 10,
+      "forks": 0,
+      "language": "JavaScript",
       "updatedAt": "2026-11-12T13:02:19Z"
     },
     {
@@ -2349,15 +2358,6 @@
       "updatedAt": "2026-11-12T13:00:25Z"
     },
     {
-      "name": "video_to_sequence",
-      "url": "https://github.com/Brajesh31/video_to_sequence",
-      "description": null,
-      "stars": 10,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-11-12T13:00:21Z"
-    },
-    {
       "name": "Zentry-game",
       "url": "https://github.com/Brajesh31/Zentry-game",
       "description": null,
@@ -2373,6 +2373,15 @@
       "stars": 10,
       "forks": 0,
       "language": "JavaScript",
+      "updatedAt": "2026-11-12T13:00:21Z"
+    },
+    {
+      "name": "video_to_sequence",
+      "url": "https://github.com/Brajesh31/video_to_sequence",
+      "description": null,
+      "stars": 10,
+      "forks": 0,
+      "language": "Python",
       "updatedAt": "2026-11-12T13:00:21Z"
     },
     {
@@ -5896,18 +5905,18 @@
     }
   ],
   "languages": {
-    "JavaScript": 16059180,
-    "HTML": 7427619,
+    "JavaScript": 17642535,
+    "HTML": 7725154,
+    "Python": 2481589,
+    "TypeScript": 8426885,
     "CSS": 6941487,
-    "Python": 2450753,
     "C++": 1746406,
     "Shell": 51995,
     "PowerShell": 30210,
     "C": 813337,
     "Makefile": 4018,
-    "TypeScript": 8426885,
     "PLpgSQL": 19821,
-    "Jupyter Notebook": 55696329,
+    "Jupyter Notebook": 55693362,
     "Java": 1027038,
     "Go": 1897,
     "CMake": 73284,
